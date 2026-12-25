@@ -2,527 +2,379 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>دبي شوز — أحذية أطفال مستوردة</title>
-<meta name="description" content="دبي شوز: أحذية أطفال مستوردة، مقاسات من 20 لـ 35، وشحن لكل محافظات مصر.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
 <style>
-:root { --pad: 20px; }
-html, body { margin: 0; min-height: 100%; background: #fff; }
-body { -webkit-text-size-adjust: 100%; }
-.d-page {
-    --d-ink: #16171a;
-    --d-muted: #6f6862;
-    --d-line: #e9e4de;
-    --d-sand: #f6f3ef;
-    --d-accent: #d94f7c;
-    max-width: 760px;
-    margin: 0 auto;
-    padding: 0 var(--pad) 40px;
-    font-family: "Cairo", system-ui, "Segoe UI", Tahoma, sans-serif;
-    color: var(--d-ink);
-    font-size: 15px;
-    line-height: 1.7;
-}
-.d-page * { box-sizing: border-box; }
-.d-page h1, .d-page h2, .d-page h3 { margin: 0; font-weight: 900; letter-spacing: -0.01em; line-height: 1.15; }
-.d-page p { margin: 0; }
-.d-page a { color: inherit; text-decoration: none; }
-.d-page img { max-width: 100%; }
-.d-page button { font-family: inherit; }
+  :root{
+    --pad:16px; --gut:10px; --accent:#1b5fbf; --ink:#111214; --muted:#6b7078;
+    --panel:#f5f5f5; --line:#e8e8e8; --white:#fff; --radius:10px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--white); color:var(--ink);
+    font-family:"Cairo","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+    font-size:14px; line-height:1.5; padding-bottom:calc(72px + env(safe-area-inset-bottom));
+  }
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+  .wrap{padding:0 var(--pad)}
 
-.d-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0 14px; }
-.d-brand { display: inline-flex; align-items: center; gap: 10px; }
-.d-brand img { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; }
-.d-brand b { font-size: 17px; font-weight: 900; line-height: 1.1; display: block; }
-.d-brand span { display: block; font-size: 10.5px; color: var(--d-muted); letter-spacing: .02em; }
+  /* header */
+  .hd{display:flex;align-items:center;gap:6px;height:54px;padding:0 var(--pad);border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--white);z-index:30}
+  .hd .logo{height:28px;width:28px;object-fit:contain;border-radius:50%}
+  .hd .sp{flex:1}
+  .ico{width:38px;height:38px;display:grid;place-items:center;border-radius:50%}
+  .ico:active{background:var(--panel)}
+  .ico svg{width:20px;height:20px;stroke:var(--ink);fill:none;stroke-width:1.7}
+  .cartbtn{position:relative}
+  .cartcount{position:absolute;top:4px;left:4px;min-width:16px;height:16px;border-radius:9px;background:var(--accent);color:#fff;font-size:10px;font-weight:700;display:grid;place-items:center;padding:0 4px}
 
-.d-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 20px; border-radius: 999px; font-weight: 700; font-size: 15px; border: 1px solid transparent; cursor: pointer; }
-.d-page .d-btn-solid { background: var(--d-ink); color: #fff; }
-.d-page .d-btn-solid:hover { background: var(--d-accent); color: #fff; }
-.d-page .d-btn-line { border-color: var(--d-line); background: #fff; color: var(--d-ink); }
-.d-btn-small { min-height: 40px; padding: 0 16px; font-size: 13.5px; }
-.d-btn-block { width: 100%; margin-top: 12px; }
-.d-btn[disabled] { opacity: .45; cursor: not-allowed; }
+  /* nav row */
+  .nav{display:flex;justify-content:space-between;gap:4px;padding:12px var(--pad);border-bottom:1px solid var(--line);overflow-x:auto}
+  .nav a{font-size:13.5px;font-weight:600;color:#3a3f46;white-space:nowrap;padding:2px 0}
+  .nav a.on{color:var(--ink);border-bottom:2px solid var(--ink)}
 
-.d-hero { position: relative; margin: 0 calc(-1 * var(--pad)); overflow: hidden; background: #e7e2dc; }
-.d-hero img { display: block; width: 100%; height: 400px; object-fit: cover; object-position: 50% 45%; }
-.d-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(12,10,9,.84) 0%, rgba(12,10,9,.42) 45%, rgba(12,10,9,.05) 78%, rgba(12,10,9,0) 100%); }
-.d-hero-body { position: absolute; inset: auto 0 0 0; padding: 22px; color: #fff; z-index: 1; }
-.d-demo { position: absolute; top: 14px; inset-inline-start: 14px; z-index: 2; padding: 5px 11px; border: 1px solid rgba(255,255,255,.55); border-radius: 999px; background: rgba(20,20,20,.3); color: #fff; font-size: 11px; letter-spacing: .08em; }
-.d-hero h1 { font-size: 32px; line-height: 1.12; }
-.d-hero p { margin-top: 10px; max-width: 32ch; color: rgba(255,255,255,.9); font-size: 14px; }
-.d-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
-.d-page .d-cta .d-btn-solid { background: #fff; color: var(--d-ink); }
-.d-page .d-cta .d-btn-solid:hover { background: var(--d-accent); color: #fff; }
-.d-page .d-cta .d-btn-line { background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.6); color: #fff; }
+  /* hero */
+  .hero{position:relative;background:var(--panel);margin:0 0 24px;padding:24px var(--pad) 0;display:flex;flex-direction:column;min-height:54vh}
+  .hero h1{margin:0;font-size:26px;line-height:1.25;font-weight:800;letter-spacing:-.2px}
+  .hero p{margin:8px 0 0;font-size:13px;color:var(--muted)}
+  .hero .cta{align-self:flex-start;margin-top:14px;background:var(--ink);color:#fff;border-radius:999px;padding:11px 22px;font-size:14px;font-weight:700}
+  .hero .art{flex:1;display:grid;place-items:end center;padding:8px 0 0}
+  .hero .art img{max-height:40vh;width:auto;object-fit:contain;mix-blend-mode:multiply}
 
-.d-strip { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0 calc(-1 * var(--pad)); padding: 12px 22px; list-style: none; background: var(--d-ink); color: #fff; font-size: 12px; }
-.d-strip li { position: relative; padding-inline-start: 14px; }
-.d-strip li::before { content: ""; position: absolute; inset-inline-start: 0; top: 50%; width: 6px; height: 6px; margin-top: -3px; border-radius: 50%; background: var(--d-accent); }
+  /* category tiles */
+  .cats{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gut);padding:0 var(--pad);margin-bottom:28px}
+  .cat{display:block}
+  .cat .ph{background:var(--panel);border-radius:var(--radius);aspect-ratio:1/1;display:grid;place-items:center;padding:14%}
+  .cat .ph img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+  .cat span{display:block;margin-top:8px;font-size:12.5px;font-weight:600;text-align:center;color:#3a3f46}
 
-.d-sec { padding: 28px 0 8px; }
-.d-sec-head h2 { font-size: 24px; }
-.d-sec-head p { margin-top: 6px; color: var(--d-muted); font-size: 14px; }
+  /* section head */
+  .shead{display:flex;align-items:baseline;justify-content:space-between;padding:0 var(--pad);margin:0 0 12px}
+  .shead h2{margin:0;font-size:16.5px;font-weight:700}
+  .shead a{font-size:12.5px;color:var(--muted)}
 
-.d-bands { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 14px; }
-.d-band { padding: 14px; border: 1px solid var(--d-line); border-radius: 16px; background: #fff; text-align: start; cursor: pointer; }
-.d-band.is-on { border-color: var(--d-ink); background: #fbfaf8; }
-.d-band b { display: block; font-size: 16px; }
-.d-band span { display: block; color: var(--d-muted); font-size: 12.5px; }
-.d-band em { display: block; margin-top: 4px; font-style: normal; font-size: 12px; color: var(--d-accent); font-weight: 700; }
+  /* grid */
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:20px var(--gut);padding:0 var(--pad)}
+  .card{display:block}
+  .card .ph{position:relative;background:var(--panel);border-radius:var(--radius);aspect-ratio:1/1;overflow:hidden}
+  .card .ph img{width:100%;height:100%;object-fit:contain;padding:13%;mix-blend-mode:multiply}
+  .badge{position:absolute;top:8px;right:8px;background:var(--white);color:var(--ink);font-size:11px;font-weight:700;padding:4px 8px;border-radius:6px}
+  .card .nm{margin:8px 0 0;font-size:13px;line-height:1.35;font-weight:600;height:2.7em;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+  .card .pr{margin:3px 0 0;font-size:14.5px;font-weight:700}
+  .card .pr s{margin-inline-start:6px;font-size:12.5px;font-weight:500;color:var(--muted)}
 
-.d-filters { display: flex; gap: 8px; overflow-x: auto; margin-top: 12px; padding-bottom: 4px; }
-.d-filters::-webkit-scrollbar { display: none; }
-.d-chip { flex: 0 0 auto; min-height: 36px; padding: 0 15px; border-radius: 999px; border: 1px solid var(--d-line); background: #fff; color: var(--d-ink); font-size: 13px; font-weight: 600; cursor: pointer; }
-.d-chip.is-on { background: var(--d-ink); border-color: var(--d-ink); color: #fff; }
-.d-count { display: block; margin-top: 10px; color: var(--d-muted); font-size: 13px; }
+  /* trust */
+  .trust{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gut);padding:24px var(--pad);margin-top:32px;border-top:1px solid var(--line)}
+  .trust div{font-size:12px;color:#3a3f46;text-align:center;line-height:1.45}
+  .trust b{display:block;font-size:12.5px;font-weight:700;color:var(--ink);margin-bottom:2px}
 
-.d-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 14px; }
-.d-card { border: 1px solid var(--d-line); border-radius: 16px; overflow: hidden; background: #fff; cursor: pointer; display: flex; flex-direction: column; }
-.d-shot { position: relative; background: var(--d-sand); }
-.d-shot img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
-.d-tag { position: absolute; inset-inline-start: 10px; top: 10px; padding: 4px 9px; border-radius: 999px; background: var(--d-ink); color: #fff; font-size: 10.5px; font-weight: 700; }
-.d-card-body { padding: 10px 12px 13px; }
-.d-card-body h3 { font-size: 14.5px; }
-.d-card-sub { color: var(--d-muted); font-size: 12px; }
-.d-card-foot { display: flex; align-items: baseline; justify-content: space-between; margin-top: 6px; }
-.d-price { font-weight: 800; font-size: 14px; color: var(--d-accent); }
-.d-empty { padding: 24px 0; color: var(--d-muted); font-size: 14px; }
+  /* follow */
+  .follow{padding:0 var(--pad) 28px;display:flex;gap:10px}
+  .follow a{flex:1;text-align:center;border:1px solid var(--line);border-radius:10px;padding:11px;font-size:13px;font-weight:600}
 
-.d-follow-grid { display: grid; gap: 12px; margin-top: 14px; }
-.d-follow-card { display: grid; gap: 2px; padding: 16px; border: 1px solid var(--d-line); border-radius: 16px; background: #fff; }
-.d-follow-card:hover { border-color: var(--d-ink); }
-.d-follow-ic { width: 34px; height: 34px; margin-bottom: 8px; border-radius: 50%; background: var(--d-ink); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 900; }
-.d-follow-card b { font-size: 15.5px; }
-.d-follow-card span { color: var(--d-muted); font-size: 13px; }
-.d-follow-card em { margin-top: 8px; font-style: normal; font-weight: 800; font-size: 13.5px; color: var(--d-accent); }
+  /* footer */
+  .foot{padding:18px var(--pad) 28px;border-top:1px solid var(--line);color:var(--muted);font-size:11.5px;line-height:1.7}
+  .foot b{color:var(--ink)}
 
-.d-steps { list-style: none; counter-reset: k; margin: 16px 0 0; padding: 0; display: grid; gap: 12px; }
-.d-steps li { counter-increment: k; position: relative; padding: 14px 16px; padding-inline-start: 52px; border: 1px solid var(--d-line); border-radius: 14px; }
-.d-steps li::before { content: counter(k); position: absolute; inset-inline-start: 14px; top: 14px; width: 26px; height: 26px; border-radius: 50%; background: var(--d-ink); color: #fff; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
-.d-steps b { display: block; font-size: 15px; }
-.d-steps span { display: block; color: var(--d-muted); font-size: 13px; }
+  /* product page */
+  .pp{background:var(--white)}
+  .gal{position:relative;background:var(--white)}
+  .slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .slides::-webkit-scrollbar{display:none}
+  .slides img{flex:0 0 100%;width:100%;aspect-ratio:1/1;object-fit:contain;padding:2%;scroll-snap-align:center;background:var(--white)}
+  .dots{display:flex;justify-content:center;gap:5px;padding:10px 0 4px}
+  .dots i{width:6px;height:6px;border-radius:50%;background:#d6d6d6;display:block}
+  .dots i.on{background:var(--ink)}
+  .thumbs{display:flex;gap:8px;padding:8px var(--pad) 0;overflow-x:auto}
+  .thumbs img{width:56px;height:56px;object-fit:contain;background:var(--panel);border-radius:8px;padding:5px;border:1px solid transparent;mix-blend-mode:multiply}
+  .thumbs img.on{border-color:var(--ink)}
+  .pinfo{padding:16px var(--pad) 0}
+  .pinfo .cat{font-size:12px;color:var(--muted)}
+  .pinfo h1{margin:4px 0 0;font-size:16px;font-weight:700;line-height:1.4}
+  .pinfo .price{margin:8px 0 0;font-size:19px;font-weight:700}
+  .sizes{margin-top:16px}
+  .sizes .lbl{font-size:12.5px;font-weight:600;margin-bottom:8px}
+  .chips{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+  .chip{border:1px solid var(--line);border-radius:8px;padding:11px 0;text-align:center;font-size:13.5px;font-weight:600;background:var(--white)}
+  .chip.on{border-color:var(--ink);background:var(--ink);color:#fff}
+  .chip.off{color:#c3c6cb;text-decoration:line-through;background:#fafafa}
+  .desc{margin:22px var(--pad) 0;font-size:13px;color:#3a3f46;line-height:1.75}
+  .desc h3{margin:0 0 6px;font-size:13.5px;font-weight:700;color:var(--ink)}
+  .desc ul{margin:0;padding-inline-start:18px}
+  .desc li{margin-bottom:4px}
+  .buybar{position:fixed;inset:auto 0 0 0;background:var(--white);border-top:1px solid var(--line);padding:10px var(--pad) calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px;align-items:center;z-index:40}
+  .buybar .p{font-size:15px;font-weight:700;min-width:74px}
+  .buybar button{flex:1;background:var(--ink);color:#fff;border-radius:999px;padding:14px;font-size:15px;font-weight:700}
+  .buybar button:disabled{background:#c9ccd1}
 
-.d-contact { margin: 30px calc(-1 * var(--pad)) 0; padding: 28px 24px; background: var(--d-ink); color: #fff; }
-.d-contact h2 { font-size: 24px; }
-.d-phone { margin-top: 8px; font-size: 28px; font-weight: 900; }
-.d-contact p + p { margin-top: 8px; color: rgba(255,255,255,.75); font-size: 14px; }
-.d-page .d-contact .d-btn { margin-top: 16px; background: #fff; color: var(--d-ink); }
-.d-page .d-contact .d-btn:hover { background: var(--d-accent); color: #fff; }
+  /* checkout */
+  .co{padding:16px var(--pad) 0}
+  .co h1{margin:0 0 4px;font-size:18px;font-weight:700}
+  .co .sub{margin:0 0 18px;font-size:12.5px;color:var(--muted)}
+  .fld{margin-bottom:12px}
+  .fld label{display:block;font-size:12.5px;font-weight:600;margin-bottom:6px}
+  .fld input,.fld select,.fld textarea{width:100%;border:1px solid var(--line);border-radius:9px;padding:12px;font:inherit;font-size:14px;background:var(--white)}
+  .fld input:focus,.fld select:focus{outline:2px solid #d7e3f7;border-color:var(--accent)}
+  .pays{display:grid;gap:8px;margin:4px 0 16px}
+  .pay{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:9px;padding:12px;font-size:13.5px;font-weight:600}
+  .pay input{width:18px;height:18px;accent-color:var(--accent)}
+  .sum{border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:16px}
+  .sum .row{display:flex;justify-content:space-between;font-size:13px;padding:5px 0}
+  .sum .row.tot{font-weight:700;border-top:1px solid var(--line);margin-top:6px;padding-top:9px;font-size:14px}
+  .notice{background:#fff8e6;border:1px solid #f0dfae;border-radius:9px;padding:10px 12px;font-size:12px;color:#6b5a20;line-height:1.6;margin-bottom:14px}
+  .co button.send{width:100%;background:var(--ink);color:#fff;border-radius:999px;padding:15px;font-size:15px;font-weight:700;margin-bottom:20px}
+  .done{padding:40px var(--pad);text-align:center}
+  .done h1{font-size:18px;margin:0 0 8px}
+  .done p{font-size:13.5px;color:var(--muted);margin:0 0 20px}
+  .done a{display:inline-block;background:#25d366;color:#fff;border-radius:999px;padding:13px 24px;font-weight:700;font-size:14px}
 
-.d-foot { padding: 22px 0 4px; }
-.d-note { color: var(--d-muted); font-size: 12.5px; line-height: 1.75; }
-.d-note b { color: var(--d-ink); }
-.d-credit { margin-top: 10px; color: var(--d-muted); font-size: 12px; }
-
-/* product page */
-.d-back { display: inline-flex; align-items: center; min-height: 40px; margin-top: 10px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--d-line); background: #fff; font-size: 13.5px; font-weight: 600; cursor: pointer; }
-.d-gallery { position: relative; margin: 14px calc(-1 * var(--pad)) 0; background: var(--d-sand); }
-.d-slides { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
-.d-slides::-webkit-scrollbar { display: none; }
-.d-slides img { flex: 0 0 100%; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; scroll-snap-align: center; }
-.d-dots { display: flex; justify-content: center; gap: 6px; padding: 10px 0 12px; }
-.d-dot { width: 7px; height: 7px; border-radius: 50%; background: #cfc7bf; }
-.d-dot.is-on { background: var(--d-ink); }
-.d-thumbs { display: flex; gap: 8px; overflow-x: auto; margin-top: 10px; }
-.d-thumbs img { width: 62px; height: 62px; object-fit: cover; border-radius: 10px; border: 2px solid transparent; cursor: pointer; }
-.d-thumbs img.is-on { border-color: var(--d-ink); }
-.d-pdp { padding-top: 16px; }
-.d-pdp-cat { color: var(--d-muted); font-size: 12.5px; }
-.d-pdp h1 { font-size: 25px; margin-top: 4px; }
-.d-pdp-sub { color: var(--d-muted); font-size: 14px; margin-top: 4px; }
-.d-pdp-price { margin-top: 8px; font-size: 26px; font-weight: 900; color: var(--d-accent); }
-.d-label { margin-top: 20px; font-weight: 800; font-size: 14px; display: flex; justify-content: space-between; align-items: baseline; }
-.d-label span { font-weight: 500; font-size: 12.5px; color: var(--d-muted); }
-.d-sizes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 10px; }
-.d-size { min-height: 48px; border-radius: 12px; border: 1px solid var(--d-line); background: #fff; color: var(--d-ink); font-size: 15px; font-weight: 700; cursor: pointer; }
-.d-size.is-on { background: var(--d-ink); border-color: var(--d-ink); color: #fff; }
-.d-size[disabled] { color: #c8c1ba; text-decoration: line-through; cursor: not-allowed; }
-.d-info { margin-top: 20px; border-top: 1px solid var(--d-line); }
-.d-info details { border-bottom: 1px solid var(--d-line); }
-.d-info summary { padding: 14px 0; font-weight: 700; font-size: 14.5px; cursor: pointer; list-style: none; display: flex; justify-content: space-between; }
-.d-info summary::-webkit-details-marker { display: none; }
-.d-info summary::after { content: "+"; color: var(--d-muted); font-weight: 400; }
-.d-info details[open] summary::after { content: "−"; }
-.d-info p { padding-bottom: 14px; color: var(--d-muted); font-size: 13.5px; }
-.d-trust { margin-top: 16px; padding: 0; }
-.d-trust li { list-style: none; display: flex; gap: 8px; align-items: center; font-size: 13px; color: var(--d-muted); }
-.d-trust li::before { content: "✓"; color: var(--d-accent); font-weight: 900; }
-
-.d-bar { position: sticky; bottom: 0; z-index: 5; margin: 20px calc(-1 * var(--pad)) 0; padding: 12px var(--pad) calc(12px + env(safe-area-inset-bottom)); background: rgba(255,255,255,.97); border-top: 1px solid var(--d-line); display: flex; align-items: center; gap: 12px; }
-.d-bar-info { flex: 1; min-width: 0; }
-.d-bar-info b { display: block; font-size: 14px; }
-.d-bar-info span { display: block; color: var(--d-muted); font-size: 12px; }
-
-/* checkout */
-.d-notice { margin-top: 14px; padding: 14px 16px; border-radius: 14px; background: #fff5f8; border: 1px solid #f6cfdc; color: #7a2140; font-size: 13px; }
-.d-notice b { display: block; margin-bottom: 2px; }
-.d-sum { display: flex; gap: 12px; align-items: center; margin-top: 14px; padding: 12px; border: 1px solid var(--d-line); border-radius: 16px; }
-.d-sum img { width: 72px; height: 72px; object-fit: cover; border-radius: 12px; background: var(--d-sand); }
-.d-sum-body { flex: 1; min-width: 0; }
-.d-sum-body b { display: block; font-size: 14.5px; }
-.d-sum-body span { display: block; color: var(--d-muted); font-size: 12.5px; }
-.d-sum-body em { display: block; margin-top: 2px; font-style: normal; font-weight: 800; color: var(--d-accent); font-size: 14px; }
-.d-form { display: grid; gap: 12px; margin-top: 18px; }
-.d-field label { display: block; font-size: 13px; font-weight: 700; margin-bottom: 5px; }
-.d-field input, .d-field select, .d-field textarea { width: 100%; min-height: 48px; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--d-line); background: #fff; font-family: inherit; font-size: 14.5px; color: var(--d-ink); }
-.d-field textarea { min-height: 74px; resize: vertical; }
-.d-field input:focus, .d-field select:focus, .d-field textarea:focus { outline: none; border-color: var(--d-ink); }
-.d-field .d-err { display: none; margin-top: 4px; color: #b3261e; font-size: 12px; }
-.d-field.is-bad input, .d-field.is-bad select, .d-field.is-bad textarea { border-color: #b3261e; }
-.d-field.is-bad .d-err { display: block; }
-.d-two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.d-pay { display: grid; gap: 8px; margin-top: 6px; }
-.d-pay label { display: flex; gap: 10px; align-items: flex-start; padding: 13px 14px; border: 1px solid var(--d-line); border-radius: 12px; cursor: pointer; font-size: 14px; }
-.d-pay label.is-on { border-color: var(--d-ink); background: #fbfaf8; }
-.d-pay input { margin-top: 5px; accent-color: #16171a; }
-.d-pay small { display: block; color: var(--d-muted); font-size: 12px; font-weight: 500; }
-.d-card-fields { display: none; gap: 10px; margin-top: 4px; }
-.d-card-fields.is-on { display: grid; }
-.d-total { display: flex; justify-content: space-between; align-items: baseline; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--d-line); font-weight: 800; }
-.d-total b { font-size: 20px; color: var(--d-accent); }
-.d-hint { margin-top: 8px; color: var(--d-muted); font-size: 12px; }
-
-@media (min-width: 560px) { .d-grid { grid-template-columns: repeat(3, 1fr); } .d-bands { grid-template-columns: repeat(4, 1fr); } .d-follow-grid { grid-template-columns: 1fr 1fr; } }
-@media (min-width: 768px) {
-    .d-page { --pad: 36px; }
-    .d-strip { padding: 12px 34px; }
-    .d-hero img { height: 480px; }
-    .d-hero h1 { font-size: 44px; }
-    .d-grid { grid-template-columns: repeat(4, 1fr); }
-    .d-sizes { grid-template-columns: repeat(7, 1fr); }
-    .d-gallery { margin-inline: 0; border-radius: 18px; overflow: hidden; }
-}
+  .empty{padding:40px var(--pad);text-align:center;color:var(--muted);font-size:13.5px}
+  .back{display:inline-flex;align-items:center;gap:6px;padding:10px var(--pad) 0;font-size:13px;color:var(--muted)}
+  @media (min-width:620px){
+    body{max-width:520px;margin:0 auto;border-inline:1px solid var(--line);min-height:100vh}
+    .grid{grid-template-columns:1fr 1fr}
+  }
 </style>
 </head>
 <body>
-<div class="d-page" id="app"></div>
+<header class="hd">
+  <button class="ico" id="menuBtn" aria-label="القائمة">
+    <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+  <a href="#/" aria-label="دبي شوز"><img class="logo" src="logo.png" alt="دبي شوز"></a>
+  <div class="sp"></div>
+  <a class="ico" href="#/search" aria-label="بحث"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></a>
+  <a class="ico cartbtn" href="#/cart" aria-label="السلة"><svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8a3 3 0 016 0"/></svg><span class="cartcount" id="cc">0</span></a>
+</header>
+<nav class="nav" id="nav"></nav>
+<main id="app"></main>
+
 <script>
-(function () {
-    var WA = '201227968896';
-    var TEL = '01227968896';
-    var TEL2 = '01222599535';
-    var FB = 'https://www.facebook.com/profile.php?id=100076320122593';
-    var TG = 'https://t.me/';
+const WA = "201227968896";              /* رقم المحل — الواتساب */
+const SHOP = "دبي شوز";
+const SIZES = [20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35];
 
-    var BANDS = [
-        { id: 'بيبي', age: '0 – 2 سنة', sizes: '20 – 24' },
-        { id: 'صغير', age: '2 – 5 سنة', sizes: '24 – 28' },
-        { id: 'مدرسي', age: '5 – 9 سنة', sizes: '28 – 32' },
-        { id: 'كبير', age: '9 – 13 سنة', sizes: '32 – 35' }
-    ];
-    var GROUPS = ['الكل', 'ولادي', 'بناتي', 'رياضي'];
+const P = [
+  {id:"baby-pink", n:"بوت جلو وردي", cat:"بناتي", p:750, old:850, badge:"الأكثر طلبًا",
+   imgs:["b1","b2","b3","b4"], off:[24,26,29,33],
+   d:["بوت شتوي مبطن بالكامل من الداخل","وجه لامع مقاوم للماء","سحاب جانبي وسهل اللبس","نعل مطاطي مانع للانزلاق"]},
+  {id:"star-black", n:"سوبرستار أسود", cat:"رياضي", p:800, old:null, badge:null,
+   imgs:["s1","s2","s3"], off:[27,30,34],
+   d:["سنيكرز جلد كلاسيك بثلاثة خطوط","نعل أبيض مطاطي","مقاسات أطفال من 24 إلى 35","مناسب للمدرسة والخروج"]},
+  {id:"kuromi-black", n:"كورومي أسود", cat:"بناتي", p:850, old:null, badge:"جديد",
+   imgs:["k1"], off:[25,32],
+   d:["سنيكرز أسود بتفاصيل كورومي","رباط مطاطي سهل للأطفال","بطانة ناعمة مريحة","نعل سميك خفيف"]},
+  {id:"chunky-bw", n:"سنيكرز أبيض وأسود", cat:"ولادي", p:700, old:800, badge:null,
+   imgs:["w1"], off:[26,31],
+   d:["سنيكرز رياضي بنعل سميك","ألوان ثابتة لا تبهت","خفيف على القدم","مناسب للاستخدام اليومي"]},
+  {id:"navy-beige", n:"سنيكرز كحلي وبيج", cat:"ولادي", p:650, old:null, badge:null,
+   imgs:["n1"], off:[23,28,33],
+   d:["سنيكرز كحلي بتفاصيل بيج","قماش شبكي يسمح بمرور الهواء","رباط مطاطي","نعل مطاطي مرن"]},
+  {id:"teal-black", n:"سنيكرز أسود وتركواز", cat:"رياضي", p:900, old:null, badge:null,
+   imgs:["t1"], off:[24,29,34],
+   d:["سنيكرز رياضي بنعل EVA","لون تركواز مميز","بطانة داخلية مبطنة","مناسب للجري واللعب"]},
+  {id:"black-chunky", n:"سنيكرز أسود", cat:"ولادي", p:800, old:null, badge:null,
+   imgs:["x1"], off:[25,30,35],
+   d:["سنيكرز أسود بنعل سميك","تصميم رياضي عملي","سهل التنظيف","مقاسات كاملة"]}
+];
 
-    var P = [
-        { id: 'baby-pink', n: 'بيبي بوت جلو', s: 'بوت مبطن للشتا', p: 700, band: 'بيبي', g: 'بناتي', tag: 'الأكثر طلبًا',
-          imgs: ['b1', 'b2', 'b3', 'b4'], sizes: [20, 21, 22, 23, 24],
-          d: 'بوت مبطن من جوه، وجهه لامع بلون روز، وقاعدة سميكة بتحمي القدم في الشتا.' },
-        { id: 'star-black', n: 'سوبر ستار أسود', s: 'سنيكرز جلد كلاسيك', p: 800, band: 'صغير', g: 'ولادي',
-          imgs: ['a1', 'a2', 'a3', 'a4'], sizes: [24, 25, 26, 27, 28],
-          d: 'موديل كلاسيك بجلد صناعي، مقدمة بيضا وتفاصيل خطوط على الجناب، وبيتلبس كل يوم.' },
-        { id: 'bow-black', n: 'بلاك باو', s: 'سنيكرز بتفاصيل فيونكة', p: 750, band: 'صغير', g: 'بناتي',
-          imgs: ['x1', 'x2'], sizes: [25, 26, 27, 28],
-          d: 'سنيكرز أسود بتفاصيل فيونكة صغيرة على الجنب، خفيف على القدم.' },
-        { id: 'chunky-grey', n: 'تشَنكي رمادي', s: 'سنيكرز رياضي', p: 850, band: 'مدرسي', g: 'رياضي',
-          imgs: ['c1', 'c2'], sizes: [28, 29, 30, 31, 32],
-          d: 'قاعدة عالية بتمتص الصدمات، مناسب للمدرسة واللعب اليومي.' },
-        { id: 'snow-silver', n: 'سنو بوت فضي', s: 'بوت شتا فضي', p: 900, band: 'كبير', g: 'بناتي',
-          imgs: ['s1'], sizes: [30, 31, 32, 33, 34],
-          d: 'بوت شتا بلون فضي، مبطن من جوه، ومناسب للبرد.' }
-    ];
+const money = n => n.toLocaleString("en-US") + " ج";
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const byId = id => P.find(x => x.id === id);
 
-    var GOV = ['القاهرة','الجيزة','الإسكندرية','البحيرة','كفر الشيخ','الدقهلية','الغربية','المنوفية','الشرقية','القليوبية','دمياط','بورسعيد','الإسماعيلية','السويس','شمال سيناء','جنوب سيناء','بني سويف','الفيوم','المنيا','أسيوط','سوهاج','قنا','الأقصر','أسوان','البحر الأحمر','الوادي الجديد','مطروح'];
+let cart = [];
+try { cart = JSON.parse(localStorage.getItem("ds-cart") || "[]"); } catch(e) { cart = []; }
+const saveCart = () => { try { localStorage.setItem("ds-cart", JSON.stringify(cart)); } catch(e){} paintCount(); };
+const paintCount = () => { document.getElementById("cc").textContent = cart.reduce((a,i)=>a+i.q,0); };
 
-    var state = { band: 'الكل', group: 'الكل', order: null };
-    try { var s0 = sessionStorage.getItem('dubai-order'); if (s0) state.order = JSON.parse(s0); } catch (e) {}
+/* ---------- views ---------- */
+function card(p){
+  const badge = p.badge ? '<span class="badge">' + esc(p.badge) + '</span>' : '';
+  const old = p.old ? '<s>' + money(p.old) + '</s>' : '';
+  return '<a class="card" href="#/p/' + p.id + '">' +
+    '<div class="ph">' + badge + '<img src="shoe/' + p.imgs[0] + '.jpg" alt="' + esc(p.n) + '" loading="lazy"></div>' +
+    '<div class="nm">' + esc(p.n) + '</div>' +
+    '<div class="pr">' + money(p.p) + old + '</div></a>';
+}
 
-    function money(v) { return v.toLocaleString('en-US') + ' ج'; }
-    function byId(id) { for (var i = 0; i < P.length; i++) if (P[i].id === id) return P[i]; return null; }
-    function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
-    function waLink(text) { return 'https://wa.me/' + WA + '?text=' + encodeURIComponent(text); }
+function viewHome(cat){
+  const list = cat && cat !== "all" ? P.filter(p => p.cat === cat) : P;
+  const heroImg = "shoe/s1.jpg";
+  return '<section class="hero">' +
+      '<h1>أحذية أطفال مستوردة</h1>' +
+      '<p>مقاسات من 20 لـ 35 · شحن لكل المحافظات</p>' +
+      '<a class="cta" href="#list">اتسوق الآن</a>' +
+      '<div class="art"><img src="' + heroImg + '" alt="بوت أطفال"></div>' +
+    '</section>' +
+    '<div class="cats">' +
+      ['ولادي','بناتي','رياضي'].map(c => {
+        const first = P.find(p => p.cat === c);
+        return '<a class="cat" href="#/c/' + encodeURIComponent(c) + '"><div class="ph"><img src="shoe/' + first.imgs[0] + '.jpg" alt="' + c + '"></div><span>' + c + '</span></a>';
+      }).join('') +
+    '</div>' +
+    '<div class="shead" id="list"><h2>' + (cat && cat !== "all" ? esc(cat) : "كل الموديلات") + '</h2><span style="font-size:12.5px;color:var(--muted)">' + list.length + ' موديل</span></div>' +
+    '<div class="grid">' + list.map(card).join('') + '</div>' +
+    '<div class="trust">' +
+      '<div><b>دفع عند الاستلام</b>تدفع لما توصلك</div>' +
+      '<div><b>شحن لكل المحافظات</b>٢ إلى ٤ أيام</div>' +
+      '<div><b>استبدال المقاس</b>خلال ١٤ يوم</div>' +
+    '</div>' +
+    '<div class="follow">' +
+      '<a href="https://www.facebook.com/profile.php?id=100076320122593" target="_blank" rel="noopener">صفحتنا على فيسبوك</a>' +
+      '<a href="https://t.me/" target="_blank" rel="noopener">تليجرام</a>' +
+    '</div>' +
+    '<div class="foot"><b>دبي شوز</b> — متجر أحذية أطفال مستوردة<br>كفر الدوار – الميزانة – شارع سوق المحمول<br>للطلب: 01227968896 · 01222599535<br><br>نسخة تجريبية للعرض: الأسعار والمقاسات توضيحية.</div>';
+}
 
-    function header() {
-        return '<div class="d-top">' +
-            '<a class="d-brand" href="#/"><img src="logo.png" alt="دبي شوز"><span><b>دبي شوز</b><span>أحذية أطفال مستوردة</span></span></a>' +
-            '<a class="d-btn d-btn-line d-btn-small" href="' + waLink('أهلاً، عايز أسأل على موديل من دبي شوز') + '" target="_blank" rel="noopener">واتساب</a>' +
-            '</div>';
-    }
+function viewProduct(id){
+  const p = byId(id);
+  if(!p) return '<div class="empty">الموديل غير موجود</div>';
+  const slides = p.imgs.map(im => '<img src="shoe/' + im + '.jpg" alt="' + esc(p.n) + '">').join('');
+  const dots = p.imgs.map((_,i) => '<i class="' + (i===0?'on':'') + '"></i>').join('');
+  const thumbs = p.imgs.length > 1 ? '<div class="thumbs" id="thumbs">' + p.imgs.map((im,i)=>'<img data-i="'+i+'" class="'+(i===0?'on':'')+'" src="shoe/'+im+'.jpg" alt="">').join('') + '</div>' : '';
+  const chips = SIZES.filter(s => s>=20 && s<=35).map(s => {
+    const off = p.off.includes(s);
+    return '<button class="chip' + (off?' off':'') + '" data-size="' + s + '"' + (off?' disabled':'') + '>' + s + '</button>';
+  }).join('');
+  return '<div class="pp">' +
+    '<a class="back" href="#/c/' + encodeURIComponent(p.cat) + '">‹ رجوع</a>' +
+    '<div class="gal"><div class="slides" id="slides">' + slides + '</div>' + (p.imgs.length>1?'<div class="dots" id="dots">' + dots + '</div>':'') + thumbs + '</div>' +
+    '<div class="pinfo">' +
+      '<div class="cat">' + esc(p.cat) + '</div>' +
+      '<h1>' + esc(p.n) + '</h1>' +
+      '<div class="price">' + money(p.p) + (p.old ? ' <s style="font-size:13px;color:var(--muted);font-weight:500">' + money(p.old) + '</s>' : '') + '</div>' +
+      '<div class="sizes"><div class="lbl">اختر المقاس</div><div class="chips" id="chips">' + chips + '</div></div>' +
+    '</div>' +
+    '<div class="desc"><h3>المواصفات</h3><ul>' + p.d.map(x=>'<li>' + esc(x) + '</li>').join('') + '</ul></div>' +
+    '<div class="desc"><h3>الشحن والاستبدال</h3><ul><li>شحن لكل محافظات مصر، ٢ إلى ٤ أيام عمل.</li><li>الدفع عند الاستلام أو فودافون كاش أو فيزا.</li><li>استبدال المقاس خلال ١٤ يوم بشرط عدم الاستخدام.</li></ul></div>' +
+    '<div style="height:24px"></div>' +
+    '<div class="buybar"><div class="p" id="barprice">' + money(p.p) + '</div><button id="addBtn" disabled>اختر المقاس</button></div>' +
+    '</div>';
+}
 
-    function filtered() {
-        return P.filter(function (p) {
-            return (state.band === 'الكل' || p.band === state.band) && (state.group === 'الكل' || p.g === state.group);
-        });
-    }
+function viewCart(){
+  if(!cart.length) return '<div class="empty">السلة فاضية.<br><br><a href="#/" style="color:var(--accent);font-weight:700">اتسوق الموديلات</a></div>';
+  const tot = cart.reduce((a,i)=>a + i.p * i.q, 0);
+  return '<div class="co"><h1>السلة</h1><p class="sub">' + cart.length + ' موديل</p>' +
+    cart.map((i,ix)=>'<div class="sum" style="margin-bottom:10px"><div class="row"><span>' + esc(i.n) + ' · مقاس ' + i.size + '</span><span>' + money(i.p * i.q) + '</span></div>' +
+      '<div class="row"><span><button data-del="' + ix + '" style="color:var(--muted);font-size:12px">حذف</button></span><span style="font-size:12px;color:var(--muted)">الكمية ' + i.q + '</span></div></div>').join('') +
+    '<div class="sum"><div class="row tot"><span>الإجمالي</span><span>' + money(tot) + '</span></div></div>' +
+    '<a href="#/checkout" style="display:block;text-align:center;background:var(--ink);color:#fff;border-radius:999px;padding:15px;font-weight:700;margin-bottom:24px">إتمام الطلب</a></div>';
+}
 
-    function cardHtml(p) {
-        return '<article class="d-card" data-id="' + p.id + '">' +
-            '<div class="d-shot"><img src="img/' + p.imgs[0] + '.jpg" alt="' + esc(p.n) + '" loading="lazy">' +
-            (p.tag ? '<span class="d-tag">' + esc(p.tag) + '</span>' : '') + '</div>' +
-            '<div class="d-card-body"><h3>' + esc(p.n) + '</h3>' +
-            '<span class="d-card-sub">' + esc(p.s) + '</span>' +
-            '<div class="d-card-foot"><span class="d-price">' + money(p.p) + '</span><span class="d-card-sub">' + esc(p.g) + '</span></div>' +
-            '</div></article>';
-    }
+function viewCheckout(){
+  if(!cart.length) return '<div class="empty">السلة فاضية.</div>';
+  const tot = cart.reduce((a,i)=>a + i.p * i.q, 0);
+  const govs = ["الإسكندرية","البحيرة","القاهرة","الجيزة","القليوبية","الدقهلية","الشرقية","الغربية","المنوفية","كفر الشيخ","دمياط","بورسعيد","الإسماعيلية","السويس","شمال سيناء","جنوب سيناء","الفيوم","بني سويف","المنيا","أسيوط","سوهاج","قنا","الأقصر","أسوان","البحر الأحمر","الوادي الجديد","مطروح"];
+  return '<div class="co"><h1>بيانات الطلب</h1><p class="sub">الشحن بيتحسب مع تأكيد الطلب على واتساب.</p>' +
+    '<div class="notice">دي نسخة تجريبية للعرض — مفيش طلب حقيقي بيتسجل هنا. الأسعار توضيحية.</div>' +
+    '<form id="coForm">' +
+      '<div class="fld"><label>الاسم</label><input name="name" required placeholder="اسمك بالكامل"></div>' +
+      '<div class="fld"><label>رقم الموبايل</label><input name="phone" required inputmode="tel" placeholder="01xxxxxxxxx"></div>' +
+      '<div class="fld"><label>المحافظة</label><select name="gov" required>' + govs.map(g=>'<option>'+g+'</option>').join('') + '</select></div>' +
+      '<div class="fld"><label>المنطقة / العنوان بالتفصيل</label><input name="addr" required placeholder="الحي، الشارع، رقم العمارة"></div>' +
+      '<div class="fld"><label>طريقة الدفع</label></div>' +
+      '<div class="pays">' +
+        '<label class="pay"><input type="radio" name="pay" value="الدفع عند الاستلام" checked> الدفع عند الاستلام</label>' +
+        '<label class="pay"><input type="radio" name="pay" value="فودافون كاش"> فودافون كاش</label>' +
+        '<label class="pay"><input type="radio" name="pay" value="فيزا"> فيزا</label>' +
+      '</div>' +
+      '<div class="sum">' + cart.map(i=>'<div class="row"><span>' + esc(i.n) + ' · ' + i.size + '</span><span>' + money(i.p*i.q) + '</span></div>').join('') +
+        '<div class="row tot"><span>الإجمالي</span><span>' + money(tot) + '</span></div></div>' +
+      '<button class="send" type="submit">تأكيد الطلب على واتساب</button>' +
+    '</form></div>';
+}
 
-    function gridHtml(list) {
-        if (!list.length) return '<p class="d-empty">مفيش موديل في القسم ده لسه.</p>';
-        return '<div class="d-grid">' + list.map(cardHtml).join('') + '</div>';
-    }
+function viewDone(o){
+  const txt = "طلب من " + SHOP + "%0A" + o.items.map(i=>"- " + encodeURIComponent(i.n) + " مقاس " + i.size + " × " + i.q).join("%0A") + "%0Aالاسم: " + encodeURIComponent(o.name) + "%0Aالموبايل: " + encodeURIComponent(o.phone) + "%0A" + encodeURIComponent(o.gov) + " - " + encodeURIComponent(o.addr) + "%0Aالدفع: " + encodeURIComponent(o.pay) + "%0Aالإجمالي: " + o.total;
+  return '<div class="done"><h1>الطلب جاهز</h1><p>اضغط تحت وهيتفتح واتساب المحل بالطلب مكتوب — ابعت الرسالة وهنأكد معاك الشحن.</p>' +
+    '<a href="https://wa.me/' + WA + '?text=' + txt + '" target="_blank" rel="noopener">إرسال الطلب على واتساب</a></div>';
+}
 
-    function homeView() {
-        var list = filtered();
-        return header() +
-        '<section class="d-hero">' +
-            '<img src="img/b1.jpg" alt="بوت أطفال من دبي شوز">' +
-            '<span class="d-demo">نسخة تجريبية DEMO</span>' +
-            '<div class="d-hero-body">' +
-                '<h1>أحذية أطفال<br>مستوردة</h1>' +
-                '<p>مقاسات من 20 لـ 35، وشحن لكل محافظات مصر.</p>' +
-                '<div class="d-cta">' +
-                    '<a class="d-btn d-btn-solid" href="#models">شوف الموديلات</a>' +
-                    '<a class="d-btn d-btn-line" href="' + waLink('أهلاً، عايز أسأل على مقاس من دبي شوز') + '" target="_blank" rel="noopener">اسأل على واتساب</a>' +
-                '</div>' +
-            '</div>' +
-        '</section>' +
-        '<ul class="d-strip"><li>مستورد بالكامل</li><li>شحن لكل المحافظات</li><li>الدفع عند الاستلام</li><li>استبدال خلال 3 أيام</li></ul>' +
-        '<section class="d-sec" id="models">' +
-            '<div class="d-sec-head"><h2>اختار السن</h2><p>الأب بيدور بالسن الأول، وبعدين بالمقاس.</p></div>' +
-            '<div class="d-bands" id="bands">' +
-                '<button class="d-band is-on" data-band="الكل"><b>كل الأعمار</b><span>20 – 35</span><em>' + P.length + ' موديل</em></button>' +
-                BANDS.map(function (b) {
-                    var n = P.filter(function (p) { return p.band === b.id; }).length;
-                    return '<button class="d-band" data-band="' + b.id + '"><b>' + b.id + '</b><span>' + b.age + '</span><em>' + n + ' موديل</em></button>';
-                }).join('') +
-            '</div>' +
-            '<div class="d-filters" id="groups">' + GROUPS.map(function (g) {
-                return '<button class="d-chip' + (g === state.group ? ' is-on' : '') + '" data-group="' + g + '">' + g + '</button>';
-            }).join('') + '</div>' +
-            '<span class="d-count" id="count">' + list.length + ' موديل</span>' +
-            '<div id="grid">' + gridHtml(list) + '</div>' +
-        '</section>' +
-        '<section class="d-sec">' +
-            '<div class="d-sec-head"><h2>تابعنا</h2><p>كل نزلة جديدة بتنزل الأول على الصفحة وعلى تيليجرام.</p></div>' +
-            '<div class="d-follow-grid">' +
-                '<a class="d-follow-card" href="' + FB + '" target="_blank" rel="noopener"><span class="d-follow-ic">f</span><b>صفحتنا على فيسبوك</b><span>تابعنا تشوف كل نزلة جديدة والمقاسات المتاحة.</span><em>تابع الصفحة ←</em></a>' +
-                '<a class="d-follow-card" href="' + TG + '" target="_blank" rel="noopener"><span class="d-follow-ic">✈</span><b>قناة تيليجرام</b><span>بننزل فيها الجديد أول بأول، وأي مقاس بيخلص بنقول عليه.</span><em>افتح القناة ←</em></a>' +
-            '</div>' +
-            '<p class="d-hint">نسخة تجريبية: لينك صفحة فيسبوك حقيقي، ولينك تيليجرام لسه مكان فاضي (المحل بيحط لينك قناته).</p>' +
-        '</section>' +
-        '<section class="d-sec">' +
-            '<div class="d-sec-head"><h2>إزاي تطلب</h2></div>' +
-            '<ol class="d-steps">' +
-                '<li><b>اختار الموديل والمقاس</b><span>كل موديل فيه صوره ومقاساته.</span></li>' +
-                '<li><b>كمّل بياناتك</b><span>الاسم والموبايل والعنوان وطريقة الدفع.</span></li>' +
-                '<li><b>أكد على واتساب</b><span>الطلب بيوصلنا جاهز، وبنأكد معاك الشحن.</span></li>' +
-            '</ol>' +
-        '</section>' +
-        '<section class="d-contact">' +
-            '<h2>كلمنا</h2>' +
-            '<p class="d-phone"><bdi dir="ltr">012 2796 8896</bdi></p>' +
-            '<p>واتساب أو مكالمة. كمان <bdi dir="ltr">012 2259 9535</bdi>.<br>البحيرة - كفر الدوار - الميزانة - شارع سوق المحمول.<br>بنشحن لكل محافظات مصر.</p>' +
-            '<a class="d-btn d-btn-solid" href="' + waLink('أهلاً، عايز أستفسر عن موديل من دبي شوز') + '" target="_blank" rel="noopener">افتح واتساب</a>' +
-        '</section>' +
-        '<footer class="d-foot">' +
-            '<p class="d-note"><b>نسخة تجريبية.</b> دي صفحة عرض لمحل دبي شوز: الصور صور المحل نفسه، والأسعار تقديرية للعرض بس (المحل بيحط أسعاره الحقيقية)، ومفيش أي طلب بيتحسب أو بيانات بتتخزن.</p>' +
-        '</footer>';
-    }
+/* ---------- router ---------- */
+function nav(cat){
+  const items = [["all","الكل"],["ولادي","ولادي"],["بناتي","بناتي"],["رياضي","رياضي"]];
+  document.getElementById("nav").innerHTML = items.map(([k,l]) =>
+    '<a href="#/c/' + (k==="all"?"all":encodeURIComponent(k)) + '" class="' + ((cat||"all")===k?"on":"") + '">' + l + '</a>').join('');
+}
 
-    function pdpView(p) {
-        var slides = p.imgs.map(function (im) { return '<img src="img/' + im + '.jpg" alt="' + esc(p.n) + '">'; }).join('');
-        var dots = p.imgs.length > 1 ? '<div class="d-dots" id="dots">' + p.imgs.map(function (_, i) {
-            return '<span class="d-dot' + (i === 0 ? ' is-on' : '') + '"></span>';
-        }).join('') + '</div>' : '';
-        var thumbs = p.imgs.length > 1 ? '<div class="d-thumbs" id="thumbs">' + p.imgs.map(function (im, i) {
-            return '<img src="img/' + im + '.jpg" data-i="' + i + '" class="' + (i === 0 ? 'is-on' : '') + '" alt="">';
-        }).join('') + '</div>' : '';
-        var sizes = [20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35].map(function (s) {
-            var has = p.sizes.indexOf(s) !== -1;
-            return '<button class="d-size" data-size="' + s + '"' + (has ? '' : ' disabled') + '>' + s + '</button>';
-        }).join('');
-        var related = P.filter(function (x) { return x.id !== p.id && (x.band === p.band || x.g === p.g); }).slice(0, 4);
-        return header() +
-        '<button class="d-back" data-back>→ رجوع</button>' +
-        '<div class="d-gallery"><div class="d-slides" id="slides">' + slides + '</div>' + dots + '</div>' +
-        thumbs +
-        '<div class="d-pdp">' +
-            '<span class="d-pdp-cat">' + esc(p.band) + ' · ' + esc(p.g) + '</span>' +
-            '<h1>' + esc(p.n) + '</h1>' +
-            '<p class="d-pdp-sub">' + esc(p.s) + '</p>' +
-            '<div class="d-pdp-price">' + money(p.p) + '</div>' +
-            '<div class="d-label">المقاس <span>المشطوب خلص</span></div>' +
-            '<div class="d-sizes" id="sizes">' + sizes + '</div>' +
-            '<ul class="d-trust">' +
-                '<li>الدفع عند الاستلام متاح</li>' +
-                '<li>استبدال أو تغيير مقاس خلال 3 أيام</li>' +
-                '<li>شحن لكل محافظات مصر</li>' +
-            '</ul>' +
-            '<div class="d-info">' +
-                '<details open><summary>الوصف</summary><p>' + esc(p.d) + '</p></details>' +
-                '<details><summary>المقاس</summary><p>المقاسات المتاحة مكتوبة فوق. لو بين مقاسين، خد الأكبر. مش لاقي مقاسك؟ ابعتلنا على واتساب ونسأل عليه.</p></details>' +
-                '<details><summary>الشحن والاستبدال</summary><p>بنشحن لكل محافظات مصر، والشحن بيتحدد حسب المحافظة وبيتأكد معاك قبل ما الطلب يتم. الاستبدال أو تغيير المقاس خلال 3 أيام بشرط إن الحذاء ما اتلبسش بره.</p></details>' +
-            '</div>' +
-        '</div>' +
-        '<div class="d-bar"><div class="d-bar-info"><b id="bar-title">' + money(p.p) + '</b><span id="bar-sub">اختار مقاسك الأول</span></div>' +
-        '<button class="d-btn d-btn-solid" id="go" disabled>أضف للطلب</button></div>' +
-        (related.length ? '<section class="d-sec"><div class="d-sec-head"><h2>ممكن يعجبك</h2></div>' + gridHtml(related) + '</section>' : '') +
-        '<footer class="d-foot"><p class="d-note"><b>نسخة تجريبية.</b> الأسعار تقديرية للعرض.</p></footer>';
-    }
+function render(){
+  const h = location.hash.replace(/^#\/?/, "");
+  const app = document.getElementById("app");
+  const parts = h.split("/");
+  if(h.startsWith("p/")){
+    nav(""); document.getElementById("nav").style.display="none";
+    app.innerHTML = viewProduct(parts[1]);
+    bindProduct(parts[1]);
+  } else if(h.startsWith("c/")){
+    const cat = decodeURIComponent(parts[1] || "all");
+    document.getElementById("nav").style.display=""; nav(cat === "all" ? "all" : cat);
+    app.innerHTML = viewHome(cat);
+    window.scrollTo(0,0);
+  } else if(h === "cart"){
+    nav(""); document.getElementById("nav").style.display="none"; app.innerHTML = viewCart();
+    app.querySelectorAll("[data-del]").forEach(b => b.onclick = () => { cart.splice(+b.dataset.del,1); saveCart(); render(); });
+  } else if(h === "checkout"){
+    nav(""); document.getElementById("nav").style.display="none"; app.innerHTML = viewCheckout();
+    document.getElementById("coForm").onsubmit = e => {
+      e.preventDefault();
+      const f = new FormData(e.target);
+      const o = {name:f.get("name"), phone:f.get("phone"), gov:f.get("gov"), addr:f.get("addr"), pay:f.get("pay"),
+                 items:cart.slice(), total:cart.reduce((a,i)=>a+i.p*i.q,0)};
+      app.innerHTML = viewDone(o);
+      cart = []; saveCart(); window.scrollTo(0,0);
+    };
+  } else if(h === "search"){
+    nav(""); document.getElementById("nav").style.display="none";
+    app.innerHTML = '<div class="co"><h1>بحث</h1><div class="fld"><input id="q" placeholder="اكتب اسم الموديل"></div><div class="grid" id="res"></div></div>';
+    const q = document.getElementById("q"), res = document.getElementById("res");
+    const run = () => {
+      const v = q.value.trim();
+      const list = v ? P.filter(p => p.n.includes(v)) : P;
+      res.innerHTML = list.map(card).join("") || '<div class="empty">مفيش نتايج</div>';
+    };
+    q.oninput = run; run(); q.focus();
+  } else {
+    document.getElementById("nav").style.display=""; nav("all");
+    app.innerHTML = viewHome("all");
+  }
+  paintCount();
+}
 
-    function checkoutView() {
-        var o = state.order;
-        if (!o) return header() + '<div class="d-sec"><p class="d-empty">مفيش طلب لسه. اختار موديل الأول.</p><a class="d-btn d-btn-solid" href="#/">شوف الموديلات</a></div>';
-        var p = byId(o.id);
-        return header() +
-        '<button class="d-back" data-back>→ رجوع</button>' +
-        '<h1 style="margin-top:14px;font-size:24px">إتمام الطلب</h1>' +
-        '<div class="d-notice"><b>دي نسخة تجريبية.</b>مفيش أي مبلغ بيتحسب، ومفيش بيانات بتتبعت أو بتتخزن. الأسعار تقديرية. آخر خطوة بتفتح واتساب برسالة فيها تفاصيل طلبك، وانت اللي بتقرر تبعتهم ولا لأ.</div>' +
-        '<div class="d-sum"><img src="img/' + p.imgs[0] + '.jpg" alt=""><div class="d-sum-body"><b>' + esc(p.n) + '</b><span>المقاس ' + o.size + ' · ' + esc(p.band) + '</span><em>' + money(p.p) + '</em></div></div>' +
-        '<form class="d-form" id="form" novalidate>' +
-            '<div class="d-field" id="f-name"><label for="name">الاسم بالكامل</label><input id="name" type="text" autocomplete="name" placeholder="مثال: أحمد محمد"><span class="d-err">اكتب اسمك.</span></div>' +
-            '<div class="d-field" id="f-phone"><label for="phone">رقم الموبايل</label><input id="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="01xxxxxxxxx"><span class="d-err">اكتب رقم موبايل مصري صحيح (11 رقم).</span></div>' +
-            '<div class="d-two">' +
-                '<div class="d-field" id="f-gov"><label for="gov">المحافظة</label><select id="gov"><option value="">اختار</option>' + GOV.map(function (g) { return '<option>' + g + '</option>'; }).join('') + '</select><span class="d-err">اختار المحافظة.</span></div>' +
-                '<div class="d-field" id="f-area"><label for="area">المنطقة / المدينة</label><input id="area" type="text" placeholder="مثال: كفر الدوار"><span class="d-err">اكتب المنطقة.</span></div>' +
-            '</div>' +
-            '<div class="d-field" id="f-addr"><label for="addr">العنوان بالتفصيل</label><textarea id="addr" placeholder="الشارع، رقم العمارة، الدور، علامة مميزة"></textarea><span class="d-err">اكتب العنوان بالتفصيل.</span></div>' +
-            '<div class="d-field"><label>طريقة الدفع</label><div class="d-pay" id="pay">' +
-                '<label class="is-on"><input type="radio" name="pay" value="الدفع عند الاستلام" checked><span>الدفع عند الاستلام<small>بتدفع للمندوب لما يوصلك</small></span></label>' +
-                '<label><input type="radio" name="pay" value="فودافون كاش"><span>فودافون كاش<small>بتبعت المبلغ وبتأكد معانا على واتساب</small></span></label>' +
-                '<label><input type="radio" name="pay" value="فيزا"><span>فيزا / ماستركارد<small>الدفع على صفحة الدفع الآمنة</small></span></label>' +
-            '</div>' +
-            '<div class="d-card-fields" id="cardfields">' +
-                '<div class="d-field"><label for="cardno">رقم الكارت</label><input id="cardno" type="text" inputmode="numeric" placeholder="0000 0000 0000 0000"></div>' +
-                '<div class="d-two"><div class="d-field"><label for="cardexp">تاريخ الانتهاء</label><input id="cardexp" type="text" placeholder="MM/YY"></div>' +
-                '<div class="d-field"><label for="cardcvv">CVV</label><input id="cardcvv" type="text" inputmode="numeric" placeholder="123"></div></div>' +
-                '<p class="d-hint">النسخة دي تجريبية: متكتبش بيانات كارت حقيقي. الخانات دي بتوضح شكل الخطوة بس.</p>' +
-            '</div></div>' +
-            '<div class="d-total"><span>الإجمالي</span><b>' + money(p.p) + '</b></div>' +
-            '<p class="d-hint">الشحن بيتحدد حسب المحافظة وبيتأكد معاك على واتساب قبل ما الطلب يتم.</p>' +
-            '<button class="d-btn d-btn-solid d-btn-block" type="submit">أكد الطلب على واتساب</button>' +
-        '</form>' +
-        '<footer class="d-foot"><p class="d-note"><b>نسخة تجريبية.</b> مفيش مبلغ بيتحسب ومفيش بيانات بتتخزن.</p></footer>';
-    }
+function bindProduct(id){
+  const p = byId(id); if(!p) return;
+  const slides = document.getElementById("slides");
+  const dots = document.getElementById("dots");
+  const thumbs = document.getElementById("thumbs");
+  const addBtn = document.getElementById("addBtn");
+  let size = null;
+  if(slides) slides.onscroll = () => {
+    const i = Math.round(slides.scrollLeft / slides.clientWidth);
+    if(dots) [...dots.children].forEach((d,k)=>d.classList.toggle("on", k===i));
+    if(thumbs) [...thumbs.children].forEach((t,k)=>t.classList.toggle("on", k===i));
+  };
+  if(thumbs) [...thumbs.children].forEach(t => t.onclick = () => {
+    slides.scrollTo({left: slides.clientWidth * (+t.dataset.i), behavior:"smooth"});
+  });
+  document.querySelectorAll("#chips .chip").forEach(c => c.onclick = () => {
+    document.querySelectorAll("#chips .chip").forEach(x => x.classList.remove("on"));
+    c.classList.add("on"); size = +c.dataset.size;
+    addBtn.disabled = false; addBtn.textContent = "أضف للسلة";
+  });
+  addBtn.onclick = () => {
+    if(!size) return;
+    const ex = cart.find(i => i.id === p.id && i.size === size);
+    if(ex) ex.q++; else cart.push({id:p.id, n:p.n, p:p.p, size:size, q:1});
+    saveCart(); location.hash = "#/cart";
+  };
+}
 
-    function render() {
-        var app = document.getElementById('app');
-        var hash = location.hash || '#/';
-        var m = hash.match(/^#\/p\/(.+)$/);
-        if (m) {
-            var p = byId(decodeURIComponent(m[1]));
-            app.innerHTML = p ? pdpView(p) : homeView();
-            if (p) wirePdp(p);
-        } else if (hash.indexOf('#/checkout') === 0) {
-            app.innerHTML = checkoutView();
-            wireCheckout();
-        } else {
-            app.innerHTML = homeView();
-            wireHome();
-        }
-        window.scrollTo(0, 0);
-    }
-
-    function refresh() {
-        document.getElementById('grid').innerHTML = gridHtml(filtered());
-        document.getElementById('count').textContent = filtered().length + ' موديل';
-    }
-
-    function wireHome() {
-        document.getElementById('bands').addEventListener('click', function (e) {
-            var b = e.target.closest('.d-band'); if (!b) return;
-            state.band = b.getAttribute('data-band');
-            [].forEach.call(this.children, function (c) { c.classList.toggle('is-on', c === b); });
-            refresh();
-        });
-        document.getElementById('groups').addEventListener('click', function (e) {
-            var b = e.target.closest('.d-chip'); if (!b) return;
-            state.group = b.getAttribute('data-group');
-            [].forEach.call(this.children, function (c) { c.classList.toggle('is-on', c === b); });
-            refresh();
-        });
-    }
-
-    function wirePdp(p) {
-        var slides = document.getElementById('slides');
-        var thumbs = document.getElementById('thumbs');
-        var dots = document.getElementById('dots');
-        if (slides) {
-            slides.addEventListener('scroll', function () {
-                var i = Math.round(slides.scrollLeft / slides.clientWidth);
-                if (dots) [].forEach.call(dots.children, function (d, k) { d.classList.toggle('is-on', k === i); });
-                if (thumbs) [].forEach.call(thumbs.children, function (t, k) { t.classList.toggle('is-on', k === i); });
-            });
-        }
-        if (thumbs) {
-            thumbs.addEventListener('click', function (e) {
-                var t = e.target.closest('img'); if (!t) return;
-                var i = Number(t.getAttribute('data-i'));
-                slides.scrollTo({ left: i * slides.clientWidth, behavior: 'smooth' });
-            });
-        }
-        var size = null;
-        var sizes = document.getElementById('sizes');
-        var go = document.getElementById('go');
-        sizes.addEventListener('click', function (e) {
-            var b = e.target.closest('.d-size'); if (!b || b.disabled) return;
-            [].forEach.call(sizes.children, function (x) { x.classList.remove('is-on'); });
-            b.classList.add('is-on');
-            size = b.getAttribute('data-size');
-            document.getElementById('bar-sub').textContent = 'مقاس ' + size + ' · ' + money(p.p);
-            go.disabled = false;
-        });
-        go.addEventListener('click', function () {
-            if (!size) return;
-            state.order = { id: p.id, size: size };
-            try { sessionStorage.setItem('dubai-order', JSON.stringify(state.order)); } catch (e) {}
-            location.hash = '#/checkout';
-        });
-    }
-
-    function wireCheckout() {
-        var form = document.getElementById('form'); if (!form) return;
-        var pay = document.getElementById('pay');
-        var cardfields = document.getElementById('cardfields');
-        pay.addEventListener('change', function (e) {
-            [].forEach.call(pay.children, function (l) { l.classList.toggle('is-on', l.contains(e.target)); });
-            cardfields.classList.toggle('is-on', e.target.value === 'فيزا');
-        });
-        form.addEventListener('input', function (e) { var f = e.target.closest('.d-field'); if (f) f.classList.remove('is-bad'); });
-        form.addEventListener('change', function (e) { var f = e.target.closest('.d-field'); if (f) f.classList.remove('is-bad'); });
-        form.addEventListener('submit', function (e) {
-            e.preventDefault();
-            var name = document.getElementById('name').value.trim();
-            var phone = document.getElementById('phone').value.replace(/\D/g, '');
-            var gov = document.getElementById('gov').value;
-            var area = document.getElementById('area').value.trim();
-            var addr = document.getElementById('addr').value.trim();
-            var method = (form.querySelector('input[name=pay]:checked') || {}).value || '';
-            var bad = function (id, on) { document.getElementById(id).classList.toggle('is-bad', on); };
-            bad('f-name', name.length < 3);
-            bad('f-phone', !/^01[0-9]{9}$/.test(phone));
-            bad('f-gov', !gov);
-            bad('f-area', area.length < 2);
-            bad('f-addr', addr.length < 6);
-            if (document.querySelector('.d-field.is-bad')) { document.querySelector('.d-field.is-bad').scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
-            var p = byId(state.order.id);
-            var lines = ['طلب جديد من صفحة دبي شوز (نسخة تجريبية)', 'الموديل: ' + p.n, 'المقاس: ' + state.order.size,
-                'السعر التقديري: ' + money(p.p), 'الاسم: ' + name, 'الموبايل: ' + phone, 'المحافظة: ' + gov,
-                'المنطقة: ' + area, 'العنوان: ' + addr, 'الدفع: ' + method];
-            window.open(waLink(lines.join('\n')), '_blank');
-        });
-    }
-
-    document.addEventListener('click', function (e) {
-        var b = e.target.closest('[data-back]');
-        if (b) { e.preventDefault(); if (history.length > 1) history.back(); else location.hash = '#/'; return; }
-        var c = e.target.closest('.d-card');
-        if (c) location.hash = '#/p/' + encodeURIComponent(c.getAttribute('data-id'));
-    });
-    window.addEventListener('hashchange', render);
-    render();
-})();
+document.getElementById("menuBtn").onclick = () => { location.hash = "#/search"; };
+window.addEventListener("hashchange", render);
+render();
 </script>
 </body>
 </html>
